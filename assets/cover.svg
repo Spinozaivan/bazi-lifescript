@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="LifeScript — 命书">
+  <rect width="1280" height="640" fill="#F7F4EF"/>
+
+  <g stroke="#E4DCCC" stroke-width="0.6" opacity="0.55">
+    <line x1="0" y1="120" x2="1280" y2="120"/>
+    <line x1="0" y1="124" x2="1280" y2="124"/>
+    <line x1="96" y1="60" x2="96" y2="580"/>
+  </g>
+
+  <g opacity="0.42">
+    <path d="M980 430 C 1030 372, 1078 356, 1112 372 C 1148 388, 1186 368, 1232 392 L 1232 452 L 980 452 Z" fill="#D8D0C0"/>
+    <path d="M1010 446 C 1060 402, 1102 392, 1136 404 C 1170 416, 1204 400, 1240 418 L 1240 470 L 1010 470 Z" fill="#C9C0AD" opacity="0.75"/>
+    <path d="M1188 352 C 1206 344, 1222 350, 1236 362 L 1236 392 L 1188 392 Z" fill="#BFB5A1" opacity="0.6"/>
+  </g>
+
+  <line x1="132" y1="96" x2="1210" y2="96" stroke="#CBBD9F" stroke-width="1"/>
+  <line x1="132" y1="560" x2="1210" y2="560" stroke="#E0D6C3" stroke-width="0.8"/>
+
+  <text x="132" y="78" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="4.5" fill="#8C8271">OPEN METHODOLOGY</text>
+  <text x="1150" y="78" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2" fill="#A79C88" text-anchor="end">v0.1</text>
+
+  <text x="128" y="316" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="112" letter-spacing="26" fill="#26231F">命书</text>
+  <text x="134" y="392" font-family="Georgia,'Times New Roman',serif" font-size="42" fill="#3B352C" letter-spacing="1">LifeScript</text>
+  <text x="136" y="436" font-family="'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="17" letter-spacing="3" fill="#6E6557">四柱八字 · 人生剧本 · 可证伪的推演</text>
+
+  <g font-family="'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" letter-spacing="3">
+    <rect x="134" y="474" width="82" height="32" rx="16" fill="none" stroke="#A8624B" stroke-width="1"/>
+    <text x="175" y="495" fill="#A8624B" text-anchor="middle">可排</text>
+    <rect x="230" y="474" width="82" height="32" rx="16" fill="none" stroke="#7C8B72" stroke-width="1"/>
+    <text x="271" y="495" fill="#7C8B72" text-anchor="middle">可推</text>
+    <rect x="326" y="474" width="82" height="32" rx="16" fill="none" stroke="#6E6557" stroke-width="1"/>
+    <text x="367" y="495" fill="#6E6557" text-anchor="middle">可核</text>
+  </g>
+
+  <text x="1150" y="500" font-family="Georgia,serif" font-size="13" fill="#9A8F7C" text-anchor="end">A falsifiable framework for</text>
+  <text x="1150" y="522" font-family="Georgia,serif" font-size="13" fill="#9A8F7C" text-anchor="end">Four Pillars of Destiny</text>
+
+  <text x="132" y="606" font-family="Helvetica,Arial,sans-serif" font-size="12" letter-spacing="1" fill="#A79C88">github.com/Spinozaivan/bazi-lifescript</text>
+</svg>

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this framework, please reference it as below."
+title: "LifeScript: A Falsifiable Framework for BaZi Readings"
+abstract: "An open methodology and prompt-engineering toolkit for reading Four Pillars of Destiny (BaZi) as a time-indexed life narrative, with explicit confidence grading, blind backtesting of past events, and stated falsification conditions. Not a prediction service."
+type: software
+authors:
+  - name: "Spinozaivan"
+    website: "https://github.com/Spinozaivan"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - bazi
+  - four-pillars
+  - chinese-astrology
+  - prompt-engineering
+  - llm
+  - falsifiability
+version: "0.1.0"
+date-released: "2026-11-29"
+url: "https://github.com/Spinozaivan/bazi-lifescript"
+repository-code: "https://github.com/Spinozaivan/bazi-lifescript"

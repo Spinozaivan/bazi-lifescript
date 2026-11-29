@@ -1,0 +1,73 @@
+name: 提交案例（命中或失败）
+description: 用脱敏信息提交一次可复核的判断，供方法论与口径校核
+title: "[案例] "
+labels: ["case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **先读这段再填。**
+        本仓库只收**已经发生、可以核对**的事件，不收未来预测，也不收"求看盘"。
+        请不要提交真实姓名、精确出生时间、身份证号、住址、联系方式。
+        命盘信息请只给结构摘要（例如：乾造 甲子 丙寅 戊午 癸亥，日主戊土，月令寅木当令），足以复算即可。
+        提交即表示你同意该案例以匿名形式用于方法讨论与统计。
+
+  - type: input
+    id: chart
+    attributes:
+      label: 命盘结构摘要（脱敏）
+      description: 四柱干支 + 性别 + 日主 + 月令，或直接给排盘结果的文字描述
+      placeholder: 乾造 甲子 丙寅 戊午 癸亥；日主戊土；月令寅木当令
+    validations:
+      required: true
+
+  - type: textarea
+    id: claim
+    attributes:
+      label: 当时的判断原文
+      description: 照抄模型或命理师的原话，不要事后美化。注明出自哪份提示词、哪一步（结构判断 / 事件锚点 / 流年）
+      placeholder: |
+        判断："2013 年官星受冲，职业身份被动变更，方向偏体制内。"
+        出处：prompts/01 第 6 节，置信度 B
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 实际发生的情况
+      description: 时间、地点、事件本身。没有发生就写"未发生"，这比编一个更值钱
+      placeholder: 2013 年确实换了工作，但去了民企而非体制内。
+    validations:
+      required: true
+
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: 你的判定
+      options:
+        - 命中
+        - 部分命中
+        - 未命中
+        - 无法判断
+    validations:
+      required: true
+
+  - type: textarea
+    id: attribution
+    attributes:
+      label: 你认为偏差出在哪
+      description: 排盘（时辰/经度）· 旺衰取法 · 格局判定 · 用神 · 流年触发 · 表达过宽。可多选
+      placeholder: 可能是流年触发取错了——寅与月支是伏吟，不是冲。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 确认
+      options:
+        - label: 我确认以上信息已脱敏，不含真实身份信息
+          required: true
+        - label: 我同意该案例以匿名形式用于本仓库的方法统计
+          required: true
